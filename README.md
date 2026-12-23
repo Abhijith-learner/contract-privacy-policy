@@ -33,6 +33,6 @@
   <p>CONTRACT is not directed to children under the age of 13.</p>
 
   <h2>5. Contact Us</h2>
-  <p>If you have any questions about this Privacy Policy, contact us at: <a href="mailto:YOUR_EMAIL@gmail.com">YOUR_EMAIL@gmail.com</a></p>
+  <p>If you have any questions about this Privacy Policy, contact us at: <a href="mailto:ogstudios.support@gmail.com">YOUR_EMAIL@gmail.com</a></p>
 </body>
 </html>
